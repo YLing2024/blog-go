@@ -12,8 +12,8 @@ all: build
 
 # 前端产物（存在则跳过；`make clean` 或删除 web/dist 可强制重建）。
 $(FRONTEND_DIST):
-	cd web && timeout 600 npm install --no-audit --no-fund
-	cd web && BUILD_OUT_DIR=dist timeout 600 npm run build
+	cd web && timeout 600 pnpm install --frozen-lockfile
+	cd web && BUILD_OUT_DIR=dist timeout 600 pnpm run build
 
 web: $(FRONTEND_DIST)
 

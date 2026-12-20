@@ -1,7 +1,7 @@
 # blog-go 接口文档
 
 本文件是博客后端 API 的权威契约文档，与 `internal/httpapi/routes.go` 的 `routeTable` 一一对应，
-由 `scripts/check-api-docs.mjs` 机检（`npm`/`node scripts/check-api-docs.mjs`，已并入 `make check`）。
+由 `scripts/check-api-docs.mjs` 机检（`pnpm run check` / `node scripts/check-api-docs.mjs`，已并入 `make check`）。
 路径、方法、状态码、响应体形状与旧实现 `blog/server`（Express 4）逐条对齐。
 
 - 所有端点都挂在 `/api/blog` 前缀下。

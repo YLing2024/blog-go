@@ -14,7 +14,7 @@
     "lint": "eslint .",
     "lint:css": "stylelint \"src/**/*.css\" --max-warnings 30",
     "test": "node --test",
-    "check": "npm run typecheck && npm run lint && npm run lint:css && npm test"
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run lint:css && pnpm test"
   },
   "dependencies": {
     "dompurify": "^3.4.13",
